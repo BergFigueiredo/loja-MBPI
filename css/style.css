@@ -1,9 +1,39 @@
-body {
-    font-family: Arial;
-    text-align: center;
-    background-color: rgb(169, 169, 232);
+* {
+    ?height: 100%;
+font-family: Arial;
 }
+body {
+   
+    text-align: center;
+    background-image:linear-gradient(to left,#5FB6D9,#94D7F2);
+    background-attachment: fixed;
+}
+main{
+ color: #250dff;
+   width: 600px;
+   padding: 10px;
+   margin: auto;
+box-shadow: #250dff 5px 3px 8px;
+}
+header {
+    color: #7822cebd;
+    box-shadow: #152e38 5px 3px 8px;
+    padding: 2%;
+    margin-top: auto;
+}
+nav ul {
+  
+    list-style-type: none;
+    padding: 0;
 
+}
+footer {
+    color: #7822cebd;
+    box-shadow: #152e38 5px 3px 8px;
+    padding: 2%;
+    margin-bottom: 10%;
+
+}
 .produto {
     border: 1px solid #ccc;
     padding: 10px;
